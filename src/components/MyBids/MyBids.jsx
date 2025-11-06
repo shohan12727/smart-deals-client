@@ -6,7 +6,7 @@ const MyBids = () => {
   const { user } = use(AuthContext);
   const [bids, setBids] = useState([]);
 
-  // console.log(user.accessToken)
+  console.log(user.accessToken)
 
   useEffect(() => {
     if (user?.email) {
